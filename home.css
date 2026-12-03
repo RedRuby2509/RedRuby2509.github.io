@@ -1,0 +1,32 @@
+@charset "utf-8";
+
+
+
+article{
+ text-align: center;
+ font-weight: bolder;
+ font-size: 2em;
+}
+
+
+
+
+@media(max-width:480px){
+ 
+  img{
+ 
+    width: 80%;
+    height: auto;
+
+  }
+}
+
+@media(min-width:481px){
+ 
+  img{
+ 
+    width: 80vh;
+    height: auto;
+
+  }
+}

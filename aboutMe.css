@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+
+
+
+section{
+   font-size: 2em;
+   
+    columns: 300px 3;
+    column-rule: 2px solid black;
+}
+h1{
+    column-span: all;
+    text-align: center;
+    font-size: 3em;
+    text-decoration: underline;
+}
+
+section p{
+    widows: 0;
+    orphans: 0;
+}

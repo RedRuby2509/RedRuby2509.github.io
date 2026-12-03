@@ -1,0 +1,64 @@
+@charset "utf-8";
+
+
+
+
+
+html{ 
+    background:linear-gradient(to bottom, white 2%, darkblue 7%,rgb(47, 164, 241) 46.5%,darkblue 93%, white 98%);
+    min-height: 100vh;
+    font-family:sans-serif;
+    background-repeat: no-repeat;
+}
+
+ul#navlist{
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr ;
+   grid-template-areas: "home aboutMe gradiant ";
+   list-style-type: none;
+   text-align: center;
+}
+@media (min-width:481px) {
+    
+
+    ul#navlist >li >a{
+        color: black;
+        text-decoration: none;
+        background-color: rgba(30, 30, 30,.2);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 30px;
+        padding-right: 30px;
+        font-size: 1.5em;
+
+    }
+}
+ul#navlist >li >a:hover{
+    color: rgb(47, 164, 241);
+    text-decoration: underline;
+    background-color: rgba(30, 30, 30,.5);
+}
+
+ul#navlist >li >a:active{
+    color: rgb(47, 164, 241);
+    text-decoration: underline;
+    background-color: rgba(30, 30, 30,.5);
+}
+
+
+@media (max-width:480px) {
+
+    ul#navlist >li >a{
+      
+        color: black;
+        text-decoration: none;
+        background-color: rgba(30, 30, 30,.2);
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 5px;
+        padding-right: 5px;
+        margin-right: 10px;
+        font-size: 0.9em;
+
+    }
+}
